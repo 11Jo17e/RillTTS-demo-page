@@ -1,4 +1,4 @@
-window.LEANTTS_SAMPLES = [
+window.RILLTTS_SAMPLES = [
   {
     "language": "zh",
     "referenceText": "产业互联网时代，面临很多安全挑战。",

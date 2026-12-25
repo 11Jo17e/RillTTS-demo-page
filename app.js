@@ -1,12 +1,12 @@
-const samples = window.LEANTTS_SAMPLES;
+const samples = window.RILLTTS_SAMPLES;
 const list = document.querySelector("#sample-list");
 const comparison = document.querySelector("#comparison");
 const featured = document.querySelector("#featured-comparison");
 const languageButtons = document.querySelectorAll("[data-lang]");
 const trackLabels = [
   ["reference", "Voice reference"],
-  ["base8", "LeanTTS · 8 steps"],
-  ["dmd4", "LeanTTS · 4 steps (DMD)"],
+  ["base8", "RillTTS · 8 steps"],
+  ["dmd4", "RillTTS · 4 steps (DMD)"],
 ];
 let playing;
 
