@@ -69,8 +69,8 @@
           <tr><th scope="col">Model</th><th scope="col">RTF</th><th scope="col">Median TTFA</th><th scope="col">95th-percentile TTFA</th></tr>
         </thead>
         <tbody>
-          <tr><th scope="row">8 steps</th><td>0.669</td><td>467 ms</td><td>525 ms</td></tr>
-          <tr><th scope="row">4 steps (DMD)</th><td>0.274</td><td>199 ms</td><td>216 ms</td></tr>
+          <tr><th scope="row">8 steps</th><td>0.372</td><td>326 ms</td><td>389 ms</td></tr>
+          <tr><th scope="row">4 steps (DMD)</th><td>0.197</td><td>181 ms</td><td>198 ms</td></tr>
         </tbody>
       </table>
       <p class="note">PyTorch FP32 on four physical Intel Xeon Gold 6326 cores, with one request at a time and five warm-up requests. Reference audio was registered before timing.</p>
@@ -91,14 +91,14 @@
             <tr>
               <th scope="row">8 steps</th>
               <td><span class="reg-excluded">0.3955</span><span class="reg-included">0.4621</span></td>
-              <td><span class="reg-excluded">333.9 ms</span><span class="reg-included">684.8 ms</span></td>
-              <td><span class="reg-excluded">413.0 ms</span><span class="reg-included">931.3 ms</span></td>
+              <td><span class="reg-excluded">333 ms</span><span class="reg-included">684 ms</span></td>
+              <td><span class="reg-excluded">413 ms</span><span class="reg-included">931 ms</span></td>
             </tr>
             <tr>
               <th scope="row">4 steps (DMD)</th>
               <td><span class="reg-excluded">0.1912</span><span class="reg-included">0.2566</span></td>
-              <td><span class="reg-excluded">172.4 ms</span><span class="reg-included">517.5 ms</span></td>
-              <td><span class="reg-excluded">216.3 ms</span><span class="reg-included">763.1 ms</span></td>
+              <td><span class="reg-excluded">172 ms</span><span class="reg-included">517 ms</span></td>
+              <td><span class="reg-excluded">216 ms</span><span class="reg-included">763 ms</span></td>
             </tr>
           </tbody>
         </table>
